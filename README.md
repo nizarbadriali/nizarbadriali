@@ -7,8 +7,8 @@ I'm part of the electrical team at **Yonder Dynamics**, UCSD's Mars rover team, 
 My projects span:
 
 - **PCB design:** USB Isolator Hub, motor drivers, sensor circuits, and power supplies using Altium, KiCad, and LTspice.
-- **Digital design:** An 8-bit CPU, UART FIFO controller, and FPGA projects using Verilog and Vivado.
-- **Embedded systems:** ESP32 and RP2040 projects involving sensors, connectivity, and hardware control.
+- **Digital design:** An Arithmetic Logic Unit, a Hexadecimal Countdown using a 7 segment display, and FPGA projects using Verilog and Vivado.
+- **Embedded systems:** ESP32 and USB Hub projects involving sensors, connectivity, and hardware control.
 
 I'm especially interested in high-speed PCB layout, signal integrity, and how hardware and firmware work together. I use this GitHub to document what I build, test, and learn along the way.
 
